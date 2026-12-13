@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Belfagor2005/iptv-org-playlists">
-    <img src="https://img.shields.io/badge/Version-1.2.0-blue.svg" alt="Version">
+    <img src="https://img.shields.io/badge/Version-1.2.1-blue.svg" alt="Version">
   </a>
 
   <a href="https://www.gnu.org/licenses/gpl-3.0.html">
@@ -53,7 +53,13 @@
 
 ## 🗓️ Version History
 
-### v1.2.0 (Current)
+### v1.2.1 (Current)
+
+**Fixes**
+- ✅ Right card (channel preview) and search bar showed nothing on the receiver: their background was drawn on top of the text. The backgrounds now sit below the text (`zPosition`).
+- ✅ The channel preview reads the highlighted group from the plugin's own list, so it works whatever the list entry layout of the image.
+
+### v1.2.0
 
 **New**
 - 🃏 **Card interface**: each group has a coloured badge, its channel count and an ON / OFF switch.
