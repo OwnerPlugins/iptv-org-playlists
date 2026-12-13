@@ -16,7 +16,7 @@ PKGV = "1.2.1+git${GITPKGV}"
 VER = "1.2.1"
 PR = "r0"
 
-SRC_URI = "git://github.com/Belfagor2005/iptv-org-playlists.git;protocol=https;branch=main"
+SRC_URI = "git://github.com/OwnerPlugins/iptv-org-playlists.git;protocol=https;branch=main"
 
 S = "${WORKDIR}/git"
 

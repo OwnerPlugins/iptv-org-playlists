@@ -1,7 +1,7 @@
 <h1 align="center">📺 iptv-org Playlists for Enigma2</h1>
 
 <p align="center">
-  <a href="https://github.com/Belfagor2005/iptv-org-playlists">
+  <a href="https://github.com/OwnerPlugins/iptv-org-playlists">
     <img src="https://img.shields.io/badge/Version-1.2.1-blue.svg" alt="Version">
   </a>
 
@@ -13,8 +13,8 @@
     <img src="https://img.shields.io/badge/Python-3.x-yellow.svg" alt="Python">
   </a>
 
-  <a href="https://github.com/Belfagor2005/iptv-org-playlists/actions/workflows/pylint.yml">
-    <img src="https://github.com/Belfagor2005/iptv-org-playlists/actions/workflows/pylint.yml/badge.svg" alt="Python package">
+  <a href="https://github.com/OwnerPlugins/iptv-org-playlists/actions/workflows/pylint.yml">
+    <img src="https://github.com/OwnerPlugins/iptv-org-playlists/actions/workflows/pylint.yml/badge.svg" alt="Python package">
   </a>
 </p>
 
@@ -35,7 +35,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Belfagor2005/iptv-org-playlists/main/screen/main-light.png" alt="iptv-org Playlists" width="800">
+  <img src="https://raw.githubusercontent.com/OwnerPlugins/iptv-org-playlists/main/screen/main-light.png" alt="iptv-org Playlists" width="800">
 </p>
 
 ---
@@ -126,14 +126,14 @@
 From telnet / SSH on the receiver:
 
 ```sh
-wget -q --no-check-certificate https://raw.githubusercontent.com/Belfagor2005/iptv-org-playlists/main/installer.sh -O - | /bin/sh
+wget -q --no-check-certificate https://raw.githubusercontent.com/OwnerPlugins/iptv-org-playlists/main/installer.sh -O - | /bin/sh
 ```
 
 The script installs `python3-requests`, downloads the latest version from GitHub and restarts Enigma2.
 
 ### `.ipk` package
 
-Download the package from the [Releases](https://github.com/Belfagor2005/iptv-org-playlists/releases) page, copy it to `/tmp` and run:
+Download the package from the [Releases](https://github.com/OwnerPlugins/iptv-org-playlists/releases) page, copy it to `/tmp` and run:
 
 ```sh
 opkg update
@@ -276,4 +276,4 @@ If you like this plugin, you can support the development:
 
 - 🌐 [corvoboys.org](https://www.corvoboys.org)
 - 📺 [iptv-org/iptv](https://github.com/iptv-org/iptv)
-- 🐛 [Report a bug](https://github.com/Belfagor2005/iptv-org-playlists/issues/new/choose)
+- 🐛 [Report a bug](https://github.com/OwnerPlugins/iptv-org-playlists/issues/new/choose)

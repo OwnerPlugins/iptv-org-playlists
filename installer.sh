@@ -1,11 +1,11 @@
 #!/bin/sh
 ## iptv-org-playlists - online installer
-## wget -q --no-check-certificate https://raw.githubusercontent.com/Belfagor2005/iptv-org-playlists/main/installer.sh -O - | /bin/sh
+## wget -q --no-check-certificate https://raw.githubusercontent.com/OwnerPlugins/iptv-org-playlists/main/installer.sh -O - | /bin/sh
 
 version='1.2.1'
 changelog='\nFix: channel preview and search bar now visible on the receiver\nCard interface, light and dark theme\nGroup search (TEXT key) and channel preview'
 
-REPO='Belfagor2005/iptv-org-playlists'
+REPO='OwnerPlugins/iptv-org-playlists'
 BRANCH='main'
 TMPPATH=/tmp/iptv-org-playlists-install
 FILEPATH=/tmp/iptv-org-playlists-main.tar.gz
