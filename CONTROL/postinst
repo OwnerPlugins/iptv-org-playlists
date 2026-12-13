@@ -1,4 +1,5 @@
 #!/bin/sh
+rm -f /tmp/iptv-org.cache /tmp/iptv-org.v2.cache > /dev/null 2>&1
 echo "***********************************"
 echo "***********************************"
 echo "  Please E2 Restart Is Required ..."

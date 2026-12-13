@@ -1,0 +1,1165 @@
+# iptv-org-playlists translations
+# Copyright (C) 2026 Lululla Team
+# This file is distributed under the same license as the package.
+msgid ""
+msgstr ""
+"Project-Id-Version: iptv-org-playlists\n"
+"PO-Revision-Date: 2026-12-13 12:57+0000\n"
+"Last-Translator: Lululla\n"
+"Language-Team: Italian\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%d bouquets created with %d channels."
+msgstr "Creati %d bouquet con %d canali."
+
+msgid "%d bouquets removed."
+msgstr "Rimossi %d bouquet."
+
+msgid "%s channels"
+msgstr "%s canali"
+
+msgid "... and %d more"
+msgstr "... e altri %d"
+
+msgid "Afghan Persian"
+msgstr "Persiano afghano"
+
+msgid "Afghanistan"
+msgstr "Afghanistan"
+
+msgid "Afrikaans"
+msgstr "Afrikaans"
+
+msgid "Albania"
+msgstr "Albania"
+
+msgid "Albanian"
+msgstr "Albanese"
+
+msgid "Algeria"
+msgstr "Algeria"
+
+msgid "American Samoa"
+msgstr "Samoa americane"
+
+msgid "Amharic"
+msgstr "Amarico"
+
+msgid "Andorra"
+msgstr "Andorra"
+
+msgid "Angola"
+msgstr "Angola"
+
+msgid "Anguilla"
+msgstr "Anguilla"
+
+msgid "Animation"
+msgstr "Animazione"
+
+msgid "Antigua and Barbuda"
+msgstr "Antigua e Barbuda"
+
+msgid "Arabic"
+msgstr "Arabo"
+
+msgid "Argentina"
+msgstr "Argentina"
+
+msgid "Armenia"
+msgstr "Armenia"
+
+msgid "Armenian"
+msgstr "Armeno"
+
+msgid "Aruba"
+msgstr "Aruba"
+
+msgid "Assamese"
+msgstr "Assamese"
+
+msgid "Assyrian Neo-Aramaic"
+msgstr "Neo-aramaico assiro"
+
+msgid "Australia"
+msgstr "Australia"
+
+msgid "Austria"
+msgstr "Austria"
+
+msgid "Auto"
+msgstr "Motori"
+
+msgid "Aymara"
+msgstr "Aymara"
+
+msgid "Azerbaijan"
+msgstr "Azerbaigian"
+
+msgid "Azerbaijani"
+msgstr "Azero"
+
+msgid "Bahamas"
+msgstr "Bahamas"
+
+msgid "Bahrain"
+msgstr "Bahrein"
+
+msgid "Bangladesh"
+msgstr "Bangladesh"
+
+msgid "Barbados"
+msgstr "Barbados"
+
+msgid "Bashkir"
+msgstr "Baschiro"
+
+msgid "Basque"
+msgstr "Basco"
+
+msgid "Belarus"
+msgstr "Bielorussia"
+
+msgid "Belarusian"
+msgstr "Bielorusso"
+
+msgid "Belgium"
+msgstr "Belgio"
+
+msgid "Belize"
+msgstr "Belize"
+
+msgid "Bengali"
+msgstr "Bengalese"
+
+msgid "Benin"
+msgstr "Benin"
+
+msgid "Bermuda"
+msgstr "Bermuda"
+
+msgid "Bhojpuri"
+msgstr "Bhojpuri"
+
+msgid "Bolivia"
+msgstr "Bolivia"
+
+msgid "Bonaire"
+msgstr "Bonaire"
+
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnia ed Erzegovina"
+
+msgid "Bosnian"
+msgstr "Bosniaco"
+
+msgid "Botswana"
+msgstr "Botswana"
+
+msgid "Brazil"
+msgstr "Brasile"
+
+msgid "British Virgin Islands"
+msgstr "Isole Vergini britanniche"
+
+msgid "Brunei"
+msgstr "Brunei"
+
+msgid "Bulgaria"
+msgstr "Bulgaria"
+
+msgid "Bulgarian"
+msgstr "Bulgaro"
+
+msgid "Burkina Faso"
+msgstr "Burkina Faso"
+
+msgid "Burmese"
+msgstr "Birmano"
+
+msgid "Burundi"
+msgstr "Burundi"
+
+msgid "Business"
+msgstr "Economia"
+
+msgid "Cambodia"
+msgstr "Cambogia"
+
+msgid "Cameroon"
+msgstr "Camerun"
+
+msgid "Canada"
+msgstr "Canada"
+
+msgid "Cancel"
+msgstr "Annulla"
+
+msgid "Cape Verde"
+msgstr "Capo Verde"
+
+msgid "Catalan"
+msgstr "Catalano"
+
+msgid "Central Kurdish"
+msgstr "Curdo centrale"
+
+msgid "Chad"
+msgstr "Ciad"
+
+msgid "Change category"
+msgstr "Cambia categoria"
+
+msgid "Chhattisgarhi"
+msgstr "Chhattisgarhi"
+
+msgid "Chile"
+msgstr "Cile"
+
+msgid "China"
+msgstr "Cina"
+
+msgid "Chinese"
+msgstr "Cinese"
+
+msgid "Classic"
+msgstr "Classici"
+
+msgid "Colombia"
+msgstr "Colombia"
+
+msgid "Comedy"
+msgstr "Commedia"
+
+msgid "Cooking"
+msgstr "Cucina"
+
+msgid "Costa Rica"
+msgstr "Costa Rica"
+
+msgid "Create bouquets"
+msgstr "Crea bouquet"
+
+msgid "Creating bouquets. This may take some time. Please be patient."
+msgstr ""
+"Creazione dei bouquet in corso. Potrebbe richiedere un po' di tempo, "
+"attendere."
+
+msgid "Creating the bouquets failed:"
+msgstr "Creazione dei bouquet non riuscita:"
+
+msgid "Croatia"
+msgstr "Croazia"
+
+msgid "Croatian"
+msgstr "Croato"
+
+msgid "Cuba"
+msgstr "Cuba"
+
+msgid "Culture"
+msgstr "Cultura"
+
+msgid "Curacao"
+msgstr "Curaçao"
+
+msgid "Cyprus"
+msgstr "Cipro"
+
+msgid "Czech"
+msgstr "Ceco"
+
+msgid "Czech Republic"
+msgstr "Repubblica Ceca"
+
+msgid "Danish"
+msgstr "Danese"
+
+msgid "Dark"
+msgstr "Scuro"
+
+msgid "Dark theme"
+msgstr "Tema scuro"
+
+msgid "Democratic Republic of the Congo"
+msgstr "Repubblica Democratica del Congo"
+
+msgid "Denmark"
+msgstr "Danimarca"
+
+msgid "Dhanwar (Nepal)"
+msgstr "Dhanwar (Nepal)"
+
+msgid "Dhivehi"
+msgstr "Maldiviano"
+
+msgid "Dholuo"
+msgstr "Luo"
+
+msgid "Dimili"
+msgstr "Zazaki"
+
+msgid "Djibouti"
+msgstr "Gibuti"
+
+msgid "Documentary"
+msgstr "Documentari"
+
+msgid "Dominica"
+msgstr "Dominica"
+
+msgid "Dominican Republic"
+msgstr "Repubblica Dominicana"
+
+msgid ""
+"Download failed. Check the internet connection and press MENU to retry."
+msgstr ""
+"Download non riuscito. Controlla la connessione internet e premi MENU per "
+"riprovare."
+
+msgid "Downloading playlist - Please wait!"
+msgstr "Download della playlist in corso - Attendere!"
+
+msgid "Dutch"
+msgstr "Olandese"
+
+msgid "East Timor"
+msgstr "Timor Est"
+
+msgid "Ecuador"
+msgstr "Ecuador"
+
+msgid "Education"
+msgstr "Istruzione"
+
+msgid "Egypt"
+msgstr "Egitto"
+
+msgid "El Salvador"
+msgstr "El Salvador"
+
+msgid "English"
+msgstr "Inglese"
+
+msgid "Entertainment"
+msgstr "Intrattenimento"
+
+msgid "Equatorial Guinea"
+msgstr "Guinea Equatoriale"
+
+msgid "Estonia"
+msgstr "Estonia"
+
+msgid "Estonian"
+msgstr "Estone"
+
+msgid "Ethiopia"
+msgstr "Etiopia"
+
+msgid "Ewe"
+msgstr "Ewe"
+
+msgid "Family"
+msgstr "Famiglia"
+
+msgid "Faroe Islands"
+msgstr "Isole Fær Øer"
+
+msgid "Faroese"
+msgstr "Faroese"
+
+msgid "Fataleka"
+msgstr "Fataleka"
+
+msgid "Fiji"
+msgstr "Figi"
+
+msgid "Finland"
+msgstr "Finlandia"
+
+msgid "Finnish"
+msgstr "Finlandese"
+
+msgid "Found %d group(s) · %s channel(s)"
+msgstr "Trovati %d gruppi · %s canali"
+
+msgid "Found %d of %d group(s)"
+msgstr "Trovati %d gruppi su %d"
+
+msgid "France"
+msgstr "Francia"
+
+msgid "French"
+msgstr "Francese"
+
+msgid "French Guiana"
+msgstr "Guyana francese"
+
+msgid "French Polynesia"
+msgstr "Polinesia francese"
+
+msgid "Gabon"
+msgstr "Gabon"
+
+msgid "Galician"
+msgstr "Galiziano"
+
+msgid "Galolen"
+msgstr "Galoli"
+
+msgid "Gambia"
+msgstr "Gambia"
+
+msgid "General"
+msgstr "Generalista"
+
+msgid "Georgia"
+msgstr "Georgia"
+
+msgid "Georgian"
+msgstr "Georgiano"
+
+msgid "German"
+msgstr "Tedesco"
+
+msgid "Germany"
+msgstr "Germania"
+
+msgid "Ghana"
+msgstr "Ghana"
+
+msgid "Greece"
+msgstr "Grecia"
+
+msgid "Greek"
+msgstr "Greco"
+
+msgid "Greenland"
+msgstr "Groenlandia"
+
+msgid "Guadeloupe"
+msgstr "Guadalupa"
+
+msgid "Guam"
+msgstr "Guam"
+
+msgid "Guatemala"
+msgstr "Guatemala"
+
+msgid "Guernsey"
+msgstr "Guernsey"
+
+msgid "Guinea"
+msgstr "Guinea"
+
+msgid "Gujarati"
+msgstr "Gujarati"
+
+msgid "Guyana"
+msgstr "Guyana"
+
+msgid "Haiti"
+msgstr "Haiti"
+
+msgid "Hausa"
+msgstr "Hausa"
+
+msgid "Hebrew"
+msgstr "Ebraico"
+
+msgid "Hindi"
+msgstr "Hindi"
+
+msgid "Honduras"
+msgstr "Honduras"
+
+msgid "Hong Kong"
+msgstr "Hong Kong"
+
+msgid "Hungarian"
+msgstr "Ungherese"
+
+msgid "Hungary"
+msgstr "Ungheria"
+
+msgid "Iceland"
+msgstr "Islanda"
+
+msgid "Icelandic"
+msgstr "Islandese"
+
+msgid "India"
+msgstr "India"
+
+msgid "Indonesia"
+msgstr "Indonesia"
+
+msgid "Indonesian"
+msgstr "Indonesiano"
+
+msgid "International"
+msgstr "Internazionale"
+
+msgid "Iran"
+msgstr "Iran"
+
+msgid "Iraq"
+msgstr "Iraq"
+
+msgid "Ireland"
+msgstr "Irlanda"
+
+msgid "Irish"
+msgstr "Irlandese"
+
+msgid "Isekiri"
+msgstr "Itsekiri"
+
+msgid "Israel"
+msgstr "Israele"
+
+msgid "Italian"
+msgstr "Italiano"
+
+msgid "Italy"
+msgstr "Italia"
+
+msgid "Ivory Coast"
+msgstr "Costa d'Avorio"
+
+msgid "Jamaica"
+msgstr "Giamaica"
+
+msgid "Japan"
+msgstr "Giappone"
+
+msgid "Japanese"
+msgstr "Giapponese"
+
+msgid "Jordan"
+msgstr "Giordania"
+
+msgid "Kannada"
+msgstr "Kannada"
+
+msgid "Kazakh"
+msgstr "Kazako"
+
+msgid "Kazakhstan"
+msgstr "Kazakistan"
+
+msgid "Kenya"
+msgstr "Kenya"
+
+msgid "Khmer"
+msgstr "Khmer"
+
+msgid "Kids"
+msgstr "Bambini"
+
+msgid "Kinyarwanda"
+msgstr "Kinyarwanda"
+
+msgid "Kirghiz"
+msgstr "Kirghiso"
+
+msgid "Konkani (macrolanguage)"
+msgstr "Konkani"
+
+msgid "Korean"
+msgstr "Coreano"
+
+msgid "Kosovo"
+msgstr "Kosovo"
+
+msgid "Kurdish"
+msgstr "Curdo"
+
+msgid "Kuwait"
+msgstr "Kuwait"
+
+msgid "Kyrgyzstan"
+msgstr "Kirghizistan"
+
+msgid "Lahnda"
+msgstr "Lahnda"
+
+msgid "Lao"
+msgstr "Lao"
+
+msgid "Laos"
+msgstr "Laos"
+
+msgid "Latin"
+msgstr "Latino"
+
+msgid "Latvia"
+msgstr "Lettonia"
+
+msgid "Latvian"
+msgstr "Lettone"
+
+msgid "Lebanon"
+msgstr "Libano"
+
+msgid "Legislative"
+msgstr "Istituzionale"
+
+msgid "Letzeburgesch"
+msgstr "Lussemburghese"
+
+msgid "Liberia"
+msgstr "Liberia"
+
+msgid "Libya"
+msgstr "Libia"
+
+msgid "Liechtenstein"
+msgstr "Liechtenstein"
+
+msgid "Lifestyle"
+msgstr "Lifestyle"
+
+msgid "Light"
+msgstr "Chiaro"
+
+msgid "Light theme"
+msgstr "Tema chiaro"
+
+msgid "Lithuania"
+msgstr "Lituania"
+
+msgid "Lithuanian"
+msgstr "Lituano"
+
+msgid "Luxembourg"
+msgstr "Lussemburgo"
+
+msgid "MENU"
+msgstr "MENU"
+
+msgid "Macao"
+msgstr "Macao"
+
+msgid "Macedonian"
+msgstr "Macedone"
+
+msgid "Madagascar"
+msgstr "Madagascar"
+
+msgid "Make IPTV bouquets based on m3u playlists from github.com/iptv-org"
+msgstr "Crea bouquet IPTV dalle playlist m3u di github.com/iptv-org"
+
+msgid "Malawi"
+msgstr "Malawi"
+
+msgid "Malay"
+msgstr "Malese"
+
+msgid "Malayalam"
+msgstr "Malayalam"
+
+msgid "Malaysia"
+msgstr "Malaysia"
+
+msgid "Maldives"
+msgstr "Maldive"
+
+msgid "Mali"
+msgstr "Mali"
+
+msgid "Malta"
+msgstr "Malta"
+
+msgid "Maltese"
+msgstr "Maltese"
+
+msgid "Mandarin Chinese"
+msgstr "Cinese mandarino"
+
+msgid "Marathi"
+msgstr "Marathi"
+
+msgid "Martinique"
+msgstr "Martinica"
+
+msgid "Mauritania"
+msgstr "Mauritania"
+
+msgid "Mayotte"
+msgstr "Mayotte"
+
+msgid "Mexico"
+msgstr "Messico"
+
+msgid "Micronesia"
+msgstr "Micronesia"
+
+msgid "Min Nan Chinese"
+msgstr "Cinese min nan"
+
+msgid "Moldova"
+msgstr "Moldavia"
+
+msgid "Monaco"
+msgstr "Monaco"
+
+msgid "Mongolia"
+msgstr "Mongolia"
+
+msgid "Mongolian"
+msgstr "Mongolo"
+
+msgid "Montenegrin"
+msgstr "Montenegrino"
+
+msgid "Montenegro"
+msgstr "Montenegro"
+
+msgid "Morocco"
+msgstr "Marocco"
+
+msgid "Movies"
+msgstr "Film"
+
+msgid "Mozambique"
+msgstr "Mozambico"
+
+msgid "Music"
+msgstr "Musica"
+
+msgid "Myanmar (Burma)"
+msgstr "Myanmar (Birmania)"
+
+msgid "Mycenaean Greek"
+msgstr "Greco miceneo"
+
+msgid "Namibia"
+msgstr "Namibia"
+
+msgid "Nepal"
+msgstr "Nepal"
+
+msgid "Nepali"
+msgstr "Nepalese"
+
+msgid "Netherlands"
+msgstr "Paesi Bassi"
+
+msgid "New Zealand"
+msgstr "Nuova Zelanda"
+
+msgid "News"
+msgstr "Notizie"
+
+msgid "Nicaragua"
+msgstr "Nicaragua"
+
+msgid "Niger"
+msgstr "Niger"
+
+msgid "Nigeria"
+msgstr "Nigeria"
+
+msgid "North Korea"
+msgstr "Corea del Nord"
+
+msgid "North Macedonia"
+msgstr "Macedonia del Nord"
+
+msgid "Norway"
+msgstr "Norvegia"
+
+msgid "Norwegian"
+msgstr "Norvegese"
+
+msgid "Norwegian Bokmål"
+msgstr "Norvegese bokmål"
+
+msgid "OFF"
+msgstr "NO"
+
+msgid "OK: select · TEXT: search · MENU: options"
+msgstr "OK: seleziona · TEXT: cerca · MENU: opzioni"
+
+msgid "ON"
+msgstr "SÌ"
+
+msgid "Oman"
+msgstr "Oman"
+
+msgid "Oriya (macrolanguage)"
+msgstr "Oriya"
+
+msgid "Outdoor"
+msgstr "Outdoor"
+
+msgid "Pakistan"
+msgstr "Pakistan"
+
+msgid "Palestine"
+msgstr "Palestina"
+
+msgid "Panama"
+msgstr "Panama"
+
+msgid "Panjabi"
+msgstr "Punjabi"
+
+msgid "Paraguay"
+msgstr "Paraguay"
+
+msgid "Parsi-Dari"
+msgstr "Dari"
+
+msgid "Pashto"
+msgstr "Pashtu"
+
+msgid "Persian"
+msgstr "Persiano"
+
+msgid "Peru"
+msgstr "Perù"
+
+msgid "Philippines"
+msgstr "Filippine"
+
+msgid "Please select the bouquets you wish to create"
+msgstr "Seleziona i bouquet che vuoi creare"
+
+msgid "Poland"
+msgstr "Polonia"
+
+msgid "Polish"
+msgstr "Polacco"
+
+msgid "Portugal"
+msgstr "Portogallo"
+
+msgid "Portuguese"
+msgstr "Portoghese"
+
+msgid "Press TEXT to search a group"
+msgstr "Premi TEXT per cercare un gruppo"
+
+msgid "Puerto Rico"
+msgstr "Porto Rico"
+
+msgid "Qatar"
+msgstr "Qatar"
+
+msgid "Really close without saving settings?"
+msgstr "Chiudere davvero senza salvare le impostazioni?"
+
+msgid "Relax"
+msgstr "Relax"
+
+msgid "Religious"
+msgstr "Religione"
+
+msgid "Reload playlist from internet"
+msgstr "Ricarica la playlist da internet"
+
+msgid "Remove all iptv-org bouquets"
+msgstr "Rimuovi tutti i bouquet iptv-org"
+
+msgid "Remove all iptv-org bouquets from the channel list?"
+msgstr "Rimuovere tutti i bouquet iptv-org dalla lista canali?"
+
+msgid "Republic of the Congo"
+msgstr "Repubblica del Congo"
+
+msgid "Romania"
+msgstr "Romania"
+
+msgid "Romanian"
+msgstr "Rumeno"
+
+msgid "Romany"
+msgstr "Romanì"
+
+msgid "Russia"
+msgstr "Russia"
+
+msgid "Russian"
+msgstr "Russo"
+
+msgid "Rwanda"
+msgstr "Ruanda"
+
+msgid "Saint Kitts and Nevis"
+msgstr "Saint Kitts e Nevis"
+
+msgid "Saint Lucia"
+msgstr "Santa Lucia"
+
+msgid "Samoa"
+msgstr "Samoa"
+
+msgid "Santali"
+msgstr "Santali"
+
+msgid "Saudi Arabia"
+msgstr "Arabia Saudita"
+
+msgid "Science"
+msgstr "Scienza"
+
+msgid "Search"
+msgstr "Cerca"
+
+msgid "Search a group (empty = show all)"
+msgstr "Cerca un gruppo (vuoto = mostra tutti)"
+
+msgid "Selected: %d group(s) · %s channel(s)"
+msgstr "Selezionati: %d gruppi · %s canali"
+
+msgid "Senegal"
+msgstr "Senegal"
+
+msgid "Serbia"
+msgstr "Serbia"
+
+msgid "Serbian"
+msgstr "Serbo"
+
+msgid "Serbo-Croatian"
+msgstr "Serbo-croato"
+
+msgid "Series"
+msgstr "Serie TV"
+
+msgid "Shop"
+msgstr "Televendite"
+
+msgid "Sierra Leone"
+msgstr "Sierra Leone"
+
+msgid "Sindhi"
+msgstr "Sindhi"
+
+msgid "Singapore"
+msgstr "Singapore"
+
+msgid "Sinhala"
+msgstr "Singalese"
+
+msgid "Sint Maarten"
+msgstr "Sint Maarten"
+
+msgid "Slovak"
+msgstr "Slovacco"
+
+msgid "Slovakia"
+msgstr "Slovacchia"
+
+msgid "Slovenia"
+msgstr "Slovenia"
+
+msgid "Slovenian"
+msgstr "Sloveno"
+
+msgid "Somali"
+msgstr "Somalo"
+
+msgid "Somalia"
+msgstr "Somalia"
+
+msgid "South Africa"
+msgstr "Sudafrica"
+
+msgid "South Korea"
+msgstr "Corea del Sud"
+
+msgid "Spain"
+msgstr "Spagna"
+
+msgid "Spanish"
+msgstr "Spagnolo"
+
+msgid "Sports"
+msgstr "Sport"
+
+msgid "Sri Lanka"
+msgstr "Sri Lanka"
+
+msgid "Sudan"
+msgstr "Sudan"
+
+msgid "Suriname"
+msgstr "Suriname"
+
+msgid "Swahili"
+msgstr "Swahili"
+
+msgid "Sweden"
+msgstr "Svezia"
+
+msgid "Swedish"
+msgstr "Svedese"
+
+msgid "Switzerland"
+msgstr "Svizzera"
+
+msgid "Syria"
+msgstr "Siria"
+
+msgid "São Tomé and Príncipe"
+msgstr "São Tomé e Príncipe"
+
+msgid "TEXT"
+msgstr "TEXT"
+
+msgid "Tagalog"
+msgstr "Tagalog"
+
+msgid "Taiwan"
+msgstr "Taiwan"
+
+msgid "Tajik"
+msgstr "Tagico"
+
+msgid "Tajikistan"
+msgstr "Tagikistan"
+
+msgid "Tamil"
+msgstr "Tamil"
+
+msgid "Tanzania"
+msgstr "Tanzania"
+
+msgid "Telugu"
+msgstr "Telugu"
+
+msgid "Tetum"
+msgstr "Tetum"
+
+msgid "Thai"
+msgstr "Thailandese"
+
+msgid "Thailand"
+msgstr "Thailandia"
+
+msgid "The playlist is empty or could not be read"
+msgstr "La playlist è vuota o non può essere letta"
+
+msgid "Tigrinya"
+msgstr "Tigrino"
+
+msgid "Toggle all"
+msgstr "Seleziona tutti"
+
+msgid "Togo"
+msgstr "Togo"
+
+msgid "Travel"
+msgstr "Viaggi"
+
+msgid "Trinidad and Tobago"
+msgstr "Trinidad e Tobago"
+
+msgid "Tunisia"
+msgstr "Tunisia"
+
+msgid "Turkey"
+msgstr "Turchia"
+
+msgid "Turkish"
+msgstr "Turco"
+
+msgid "Turkmen"
+msgstr "Turkmeno"
+
+msgid "Turkmenistan"
+msgstr "Turkmenistan"
+
+msgid "Uganda"
+msgstr "Uganda"
+
+msgid "Ukraine"
+msgstr "Ucraina"
+
+msgid "Ukrainian"
+msgstr "Ucraino"
+
+msgid "Undefined"
+msgstr "Non definito"
+
+msgid "United Arab Emirates"
+msgstr "Emirati Arabi Uniti"
+
+msgid "United Kingdom"
+msgstr "Regno Unito"
+
+msgid "United States"
+msgstr "Stati Uniti"
+
+msgid "Urdu"
+msgstr "Urdu"
+
+msgid "Uruguay"
+msgstr "Uruguay"
+
+msgid "Uzbek"
+msgstr "Uzbeko"
+
+msgid "Uzbekistan"
+msgstr "Uzbekistan"
+
+msgid "Vatican City"
+msgstr "Città del Vaticano"
+
+msgid "Venezuela"
+msgstr "Venezuela"
+
+msgid "Vietnam"
+msgstr "Vietnam"
+
+msgid "Vietnamese"
+msgstr "Vietnamita"
+
+msgid "Weather"
+msgstr "Meteo"
+
+msgid "Western Sahara"
+msgstr "Sahara Occidentale"
+
+msgid "Yemen"
+msgstr "Yemen"
+
+msgid "Yucatec Maya"
+msgstr "Maya yucateco"
+
+msgid "Yue Chinese"
+msgstr "Cinese cantonese"
+
+msgid "Zambia"
+msgstr "Zambia"
+
+msgid "Zimbabwe"
+msgstr "Zimbabwe"
+
+msgid "country"
+msgstr "paese"
+
+msgid "genre"
+msgstr "genere"
+
+msgid "iptv-org"
+msgstr "iptv-org"
+
+msgid "iptv-org playlists"
+msgstr "iptv-org playlists"
+
+msgid "language"
+msgstr "lingua"
+
+msgid "not selected"
+msgstr "non selezionato"
+
+msgid "will be created"
+msgstr "verrà creato"

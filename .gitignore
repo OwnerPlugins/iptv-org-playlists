@@ -2,3 +2,10 @@ __pycache__/
 
 # skin preview renders (tools/preview_skin.py)
 previews/
+
+# gettext / update_translations.py
+*.po~
+*.pot~
+temp_python.pot
+temp.pot
+translation_cache.json.tmp

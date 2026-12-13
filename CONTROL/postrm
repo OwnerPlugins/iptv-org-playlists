@@ -1,4 +1,4 @@
-﻿#!/bin/sh
+#!/bin/sh
 # <!-- **************************************  -->
 # <!-- Don't Remove this Disclaimer            -->
 # <!-- **************************************  -->
@@ -10,9 +10,8 @@ EXTDIR="/usr/lib/enigma2/python/Plugins/Extensions/iptv-org-playlists"
 if [ -d "$EXTDIR" ]; then
    rm -rf "$EXTDIR" > /dev/null 2>&1
 fi
+rm -f /tmp/iptv-org.cache /tmp/iptv-org.v2.cache > /dev/null 2>&1
 echo "*****************************************"
 echo "*          ....done                     *"
 echo "*****************************************"
 exit 0
-
-

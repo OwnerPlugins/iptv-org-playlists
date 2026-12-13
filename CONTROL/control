@@ -4,8 +4,9 @@ Section: misc
 Priority: optional
 Architecture: all
 Maintainer: lululla
-Description: iptv-org-playlists
+Depends: python3-requests
+Description: Make IPTV bouquets based on m3u playlists from github.com/iptv-org
 Source: enigma2-plugin-extensions-iptv-org-playlists
-Homepage: linuxsat-support forum
+Homepage: https://github.com/Belfagor2005/iptv-org-playlists
 OE: enigma2-plugin-extensions-iptv-org-playlists
-License: gpl
+License: GPLv3

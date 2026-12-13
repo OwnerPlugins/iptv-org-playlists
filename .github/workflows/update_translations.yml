@@ -2,6 +2,13 @@ name: Update Translations
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   update-translations:
     runs-on: ubuntu-latest
@@ -14,12 +21,13 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Install gettext (msgmerge, msgfmt)
+      - name: Install gettext
         run: |
           sudo apt-get update
           sudo apt-get install -y gettext
-      - name: Run translation updaters
+      - name: Run translation updaters (offline mode)
         run: |
+          set -e
           for pyfile in $(find . -type f -name "update_translations.py"); do
             plugin_dir=$(dirname "$pyfile")
             echo "Running translation updater in $plugin_dir"
@@ -35,8 +43,8 @@ jobs:
           git add .
           if ! git diff --cached --quiet; then
             git commit -m "Update translations via workflow"
-            git pull --rebase origin main
-            git push origin main
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "${GITHUB_REF_NAME}"
           else
             echo "No changes to commit"
           fi

@@ -1,11 +1,11 @@
-#!/bin/bash
+#!/bin/sh
 ## iptv-org-playlists - online installer
-## wget -q --no-check-certificate https://raw.githubusercontent.com/OwnerPlugins/iptv-org-playlists/main/installer.sh -O - | /bin/sh
+## wget -q --no-check-certificate https://raw.githubusercontent.com/Belfagor2005/iptv-org-playlists/main/installer.sh -O - | /bin/sh
 
-version='2.7'
-changelog='\nNew iptv-org-playlists JSON API (site moved to /v2)\nHybrid skin HD / FHD / WQHD / UHD\nNon-blocking network, player fixes\n15 languages, settings inside the plugin'
+version='1.2.0'
+changelog='\nNew card interface, light and dark theme\nGroup search (TEXT key) and channel preview\nNon-blocking download, crash fixes\nItalian translation'
 
-REPO='OwnerPlugins/iptv-org-playlists'
+REPO='Belfagor2005/iptv-org-playlists'
 BRANCH='main'
 TMPPATH=/tmp/iptv-org-playlists-install
 FILEPATH=/tmp/iptv-org-playlists-main.tar.gz
@@ -85,8 +85,7 @@ if ! command -v wget >/dev/null 2>&1; then
     command -v wget >/dev/null 2>&1 || { echo "wget is required"; cleanup; exit 1; }
 fi
 
-## runtime dependencies (six: plugin.py, requests: lib/Utils.py)
-install_pkg python3-six
+## runtime dependency (plugin.py downloads the playlists with requests)
 install_pkg python3-requests
 
 if [ "$OSTYPE" = "OE" ]; then
@@ -130,11 +129,11 @@ if ! cp -r "$SRC"/. "$PLUGINPATH"/; then
     exit 1
 fi
 find "$PLUGINPATH" -name "__pycache__" -type d -prune -exec rm -rf {} + 2>/dev/null
-rm -rf /tmp/iptv-org-playlists /tmp/iptv-org-playlists_groups_debug.html 2>/dev/null
+rm -f /tmp/iptv-org.cache /tmp/iptv-org.v2.cache 2>/dev/null
 sync
 
 echo "Verifying installation..."
-for f in plugin.py __init__.py lib/skin_scaler.py skin/templates/main.xml; do
+for f in plugin.py __init__.py icon.png logo.png; do
     if [ ! -f "$PLUGINPATH/$f" ]; then
         echo "Installation failed: missing $f"
         cleanup
@@ -167,7 +166,7 @@ fi
 cat <<EOF
 
 #########################################################
-#          iptv-org-playlists $version INSTALLED SUCCESSFULLY            #
+#     iptv-org-playlists $version INSTALLED SUCCESSFULLY     #
 #                developed by LULULLA                   #
 #               https://corvoboys.org                   #
 #########################################################
