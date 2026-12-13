@@ -4,9 +4,15 @@ from Components.Language import language
 from Tools.Directories import resolveFilename, SCOPE_PLUGINS
 
 
+__author__ = "Lululla"
+__email__ = "ekekaz@gmail.com"
+__copyright__ = "Copyright (c) 2026 Lululla"
+__license__ = "GPL-v3"
+__version__ = "1.2.0"
+
 PluginLanguageDomain = "iptv-org-playlists"
 PluginLanguagePath = "Extensions/iptv-org-playlists/locale"
-__version__ = "1.2.0"
+
 
 def pluginlanguagedomain():
 	return PluginLanguageDomain
