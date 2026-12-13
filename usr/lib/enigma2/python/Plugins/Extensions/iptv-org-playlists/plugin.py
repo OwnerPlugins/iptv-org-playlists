@@ -237,14 +237,14 @@ PLUGIN_DIR = os_path.dirname(os_path.abspath(__file__)) if "__file__" in globals
 
 SKIN_FHD = """
 <screen name="IPTVOrgPlaylists" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{BG}">
-	<eLabel position="0,0" size="1920,100" backgroundColor="{HEADER}" zPosition="-1" />
+	<eLabel position="0,0" size="1920,100" backgroundColor="{HEADER}" zPosition="-2" />
 	<eLabel position="0,100" size="1920,2" backgroundColor="{BORDER}" />
 	<ePixmap pixmap="{LOGO}" position="60,22" size="56,56" alphatest="blend" scale="1" />
 	<widget source="Title" render="Label" position="132,22" size="1000,56" font="Regular;34" valign="center" foregroundColor="{TEXT}" backgroundColor="{HEADER}" transparent="1" />
 	<widget source="category" render="Label" position="1560,28" size="300,44" font="Regular;24" halign="center" valign="center" foregroundColor="#00ffffff" backgroundColor="{ACCENT}" />
 
-	<eLabel position="60,124" size="1800,68" backgroundColor="{BORDER}" />
-	<eLabel position="62,126" size="1796,64" backgroundColor="{CARD}" />
+	<eLabel position="60,124" size="1800,68" backgroundColor="{BORDER}" zPosition="-2" />
+	<eLabel position="62,126" size="1796,64" backgroundColor="{CARD}" zPosition="-1" />
 	<widget source="search" render="Label" position="90,126" size="1560,64" font="Regular;26" valign="center" foregroundColor="{TEXT}" backgroundColor="{CARD}" transparent="1" />
 	<widget source="key_text" render="Label" position="1720,138" size="120,40" font="Regular;20" halign="center" valign="center" foregroundColor="{PILL_TEXT}" backgroundColor="{PILL}" />
 	<widget source="found" render="Label" position="64,202" size="900,36" font="Regular;22" valign="center" foregroundColor="{MUTED}" backgroundColor="{BG}" transparent="1" />
@@ -252,8 +252,8 @@ SKIN_FHD = """
 
 	<widget name="config" position="60,244" size="1120,672" itemHeight="96" scrollbarMode="showOnDemand" enableWrapAround="1" foregroundColor="{TEXT}" backgroundColor="{BG}" foregroundColorSelected="{TEXT}" backgroundColorSelected="{BG}" transparent="0" />
 
-	<eLabel position="1210,250" size="650,660" backgroundColor="{BORDER}" />
-	<eLabel position="1212,252" size="646,656" backgroundColor="{CARD}" />
+	<eLabel position="1210,250" size="650,660" backgroundColor="{BORDER}" zPosition="-2" />
+	<eLabel position="1212,252" size="646,656" backgroundColor="{CARD}" zPosition="-1" />
 	<widget name="badge" position="1240,280" size="76,76" font="Regular;30" halign="center" valign="center" foregroundColor="#00ffffff" backgroundColor="{ACCENT}" />
 	<widget source="info_title" render="Label" position="1336,276" size="500,44" font="Regular;32" valign="center" foregroundColor="{TEXT}" backgroundColor="{CARD}" transparent="1" />
 	<widget source="info_sub" render="Label" position="1336,320" size="500,36" font="Regular;22" valign="center" foregroundColor="{MUTED}" backgroundColor="{CARD}" transparent="1" />
@@ -261,7 +261,7 @@ SKIN_FHD = """
 	<widget source="info" render="Label" position="1240,396" size="590,440" font="Regular;24" foregroundColor="{TEXT}" backgroundColor="{CARD}" transparent="1" />
 	<widget source="status" render="Label" position="1240,840" size="590,56" font="Regular;21" valign="bottom" foregroundColor="{WARN}" backgroundColor="{CARD}" transparent="1" />
 
-	<eLabel position="0,950" size="1920,130" backgroundColor="{HEADER}" zPosition="-1" />
+	<eLabel position="0,950" size="1920,130" backgroundColor="{HEADER}" zPosition="-2" />
 	<eLabel position="0,950" size="1920,2" backgroundColor="{BORDER}" />
 	<eLabel position="60,990" size="10,44" backgroundColor="{RED}" />
 	<widget source="key_red" render="Label" position="84,990" size="340,44" font="Regular;26" valign="center" foregroundColor="{TEXT}" backgroundColor="{HEADER}" transparent="1" />
@@ -447,14 +447,18 @@ class PluginSetup(Screen):
 
 	def updateInfo(self):
 		groups = self.groups()
-		current = self["config"].getCurrent()
-		if not current:
+		try:
+			index = self["config"].getSelectedIndex()
+		except Exception:
+			index = -1
+		if self.busy or not self.options or not 0 <= index < len(self.options):
 			self.setBadge("", themeColors()["PILL"])
 			self["info_title"].text = ""
 			self["info_sub"].text = ""
 			self["info"].text = ""
 			return
-		title, group = current[0][0], current[0][1]
+		group = self.options[index]
+		title = groupTitle(group)
 		channels = groups.get(group, [])
 		self.setBadge(initials(title), badgeColor(group))
 		self["info_title"].text = title

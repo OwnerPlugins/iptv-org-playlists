@@ -11,12 +11,12 @@ RDEPENDS:${PN} = "python3-requests"
 inherit allarch gitpkgv
 
 SRCREV = "${AUTOREV}"
-PV = "1.2.0+git${SRCPV}"
-PKGV = "1.2.0+git${GITPKGV}"
-VER = "1.2.0"
+PV = "1.2.1+git${SRCPV}"
+PKGV = "1.2.1+git${GITPKGV}"
+VER = "1.2.1"
 PR = "r0"
 
-SRC_URI = "git://github.com/Belfagor2005/iptv-org-playlists.git;protocol=https;branch=main"
+SRC_URI = "git://github.com/OwnerPlugins/iptv-org-playlists.git;protocol=https;branch=main"
 
 S = "${WORKDIR}/git"
 

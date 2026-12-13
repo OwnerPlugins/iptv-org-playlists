@@ -1,5 +1,5 @@
 Package: enigma2-plugin-extensions-iptv-org-playlists
-Version: 1.2.0
+Version: 1.2.1
 Section: misc
 Priority: optional
 Architecture: all
@@ -7,6 +7,6 @@ Maintainer: lululla
 Depends: python3-requests
 Description: Make IPTV bouquets based on m3u playlists from github.com/iptv-org
 Source: enigma2-plugin-extensions-iptv-org-playlists
-Homepage: https://github.com/Belfagor2005/iptv-org-playlists
+Homepage: https://github.com/OwnerPlugins/iptv-org-playlists
 OE: enigma2-plugin-extensions-iptv-org-playlists
 License: GPLv3
