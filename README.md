@@ -45,17 +45,6 @@ Puoi scegliere i gruppi **per genere, lingua o paese**. Il plugin genera i bouqu
 |---|---|
 | ![Tema chiaro](screen/main-light.png) | ![Tema scuro](screen/main-dark.png) |
 
-| Ricerca | Menu opzioni |
-|---|---|
-| ![Ricerca di un gruppo](screen/search.png) | ![Menu](screen/menu.png) |
-
-| Bouquet creati nella lista canali |
-|---|
-| ![Bouquet nella lista canali](screen/bouquets.png) |
-
-> 📁 Le immagini vanno nella cartella [`screen/`](screen/) con i nomi indicati sopra:
-> `main-light.png`, `main-dark.png`, `search.png`, `menu.png`, `bouquets.png`.
-
 ---
 
 ## Requisiti
